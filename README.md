@@ -93,9 +93,9 @@ A multi-sector funding and investment marketplace connecting capital seekers wit
 ### 🌸 LUNORA
 **Wellness, Your Way**
 
-A PCOS wellness application that tracks and predicts wellness patterns through personalized logging and a supportive user experience.
+A local-first PCOS wellness and cycle tracker that records symptoms, cycles and wellbeing, estimates upcoming periods from logged history, and surfaces personal patterns.
 
-`FLUTTER` `SUPABASE`
+`FLUTTER` `DART` `HIVE`
 
 [EXPLORE REPOSITORY →](https://github.com/WTiebebedigha22/lunora)
 
