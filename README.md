@@ -93,11 +93,11 @@ A multi-sector funding and investment marketplace connecting capital seekers wit
 ### 🌸 LUNORA
 **Wellness, Your Way**
 
-A PCOS wellness tracking application built around personalized tracking and a supportive user experience.
+A PCOS wellness application that tracks and predicts wellness patterns through personalized logging and a supportive user experience.
 
 `FLUTTER` `SUPABASE`
 
-[EXPLORE REPOSITORY →](https://github.com/WTiebebedigha22/pcos_tracker)
+[EXPLORE REPOSITORY →](https://github.com/WTiebebedigha22/lunora)
 
 </td>
 </tr>
